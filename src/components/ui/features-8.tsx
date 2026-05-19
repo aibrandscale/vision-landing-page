@@ -132,10 +132,26 @@ export function Features() {
   return (
     <section
       id="process"
-      className="relative bg-transparent py-20 md:py-28 border-y border-[var(--color-border-soft)] overflow-hidden"
+      className="relative bg-black py-20 md:py-28 overflow-hidden"
     >
-      <BGPattern variant="horizontal-lines" mask="fade-y" size={42} fill="rgba(255,255,255,0.05)" />
-      <div className="relative mx-auto max-w-6xl px-5 md:px-8">
+      <BGPattern variant="horizontal-lines" mask="fade-y" size={42} fill="rgba(255,255,255,0.06)" />
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-x-0 top-0 h-40 z-[1]"
+        style={{
+          background:
+            "linear-gradient(to bottom, var(--background) 0%, rgba(7,4,15,0.6) 50%, transparent 100%)",
+        }}
+      />
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-40 z-[1]"
+        style={{
+          background:
+            "linear-gradient(to top, var(--background) 0%, rgba(7,4,15,0.6) 50%, transparent 100%)",
+        }}
+      />
+      <div className="relative z-10 mx-auto max-w-6xl px-5 md:px-8">
         <div className="mx-auto max-w-3xl text-center mb-12 md:mb-16">
           <div className="flex justify-center">
             <span className="vs-eyebrow-pill inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-[11px] uppercase tracking-[0.22em] text-white/85">
@@ -146,28 +162,26 @@ export function Features() {
           <h2 className="mt-5 font-display text-[34px] sm:text-[44px] md:text-[56px] leading-[1.05] tracking-[-0.04em] font-semibold uppercase vs-gradient-heading">
             От първия разговор до първите резултати, ето точно как изглежда
           </h2>
-          <p className="mt-5 text-[15px] md:text-[17px] leading-[1.6] text-[var(--color-fg-muted)]">
+          <p className="mt-5 text-[17px] md:text-[19px] leading-[1.6] text-[var(--color-fg-muted)]">
             Никакви изненади. Никакъв хаос. Знаеш какво се случва на всяка стъпка.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
           {STEPS.map((s) => (
-            <CornerFrame key={s.num} className="relative rounded-lg overflow-hidden">
-              <div className="relative aspect-[16/8] w-full bg-[radial-gradient(ellipse_at_center,rgba(163,102,255,0.08),transparent_70%)] border-b border-[var(--color-border-soft)]">
-                <div className="absolute inset-0 p-4">{s.visual}</div>
-                <span className="absolute top-3 left-4 font-display text-[12px] font-semibold tracking-[0.22em] text-[var(--color-accent-2)]">
-                  {s.num}
-                </span>
+            <CornerFrame key={s.num} className="relative rounded-lg p-6 md:p-7">
+              <span className="font-display text-[12px] font-semibold tracking-[0.22em] text-[var(--color-accent-2)]">
+                {s.num}
+              </span>
+              <div className="mt-4 relative aspect-[16/7] w-full">
+                {s.visual}
               </div>
-              <div className="p-6 md:p-7">
-                <h3 className="font-display text-[20px] md:text-[22px] font-semibold tracking-[-0.02em] text-white">
-                  {s.title}
-                </h3>
-                <p className="mt-3 text-[14px] md:text-[15px] leading-[1.6] text-[var(--color-fg-dim)]">
-                  {s.description}
-                </p>
-              </div>
+              <h3 className="mt-5 font-display text-[22px] md:text-[24px] font-semibold tracking-[-0.02em] text-white">
+                {s.title}
+              </h3>
+              <p className="mt-3 text-[16px] md:text-[17px] leading-[1.6] text-[var(--color-fg-dim)]">
+                {s.description}
+              </p>
             </CornerFrame>
           ))}
         </div>

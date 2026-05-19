@@ -85,7 +85,7 @@ export function Testimonials() {
             Какво казват партньорите ни
           </h2>
 
-          <p className="mt-5 text-[15px] md:text-[17px] leading-[1.6] text-[var(--color-fg-muted)]">
+          <p className="mt-5 text-[17px] md:text-[19px] leading-[1.6] text-[var(--color-fg-muted)]">
             Реални резултати от хората, с които работим всеки ден.
           </p>
         </motion.div>

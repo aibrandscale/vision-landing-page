@@ -35,7 +35,7 @@ export function WhyUs() {
           Защо да избереш нас?
         </h2>
 
-        <p className="mt-5 mx-auto max-w-2xl text-center text-[15px] md:text-[17px] leading-[1.6] text-[var(--color-fg-muted)]">
+        <p className="mt-5 mx-auto max-w-2xl text-center text-[17px] md:text-[19px] leading-[1.6] text-[var(--color-fg-muted)]">
           Повечето агенции изяждат бюджета ти. Ние го умножаваме.
         </p>
 
@@ -46,7 +46,7 @@ export function WhyUs() {
             </h3>
             <ul className="mt-6 space-y-4">
               {ROWS.map((r, i) => (
-                <li key={i} className="flex items-start gap-3 text-[14px] md:text-[15px] leading-[1.55] text-[var(--color-fg-dim)]">
+                <li key={i} className="flex items-start gap-3 text-[16px] md:text-[17px] leading-[1.55] text-[var(--color-fg-dim)]">
                   <span className="mt-0.5 flex-shrink-0 inline-flex items-center justify-center w-6 h-6 rounded-full bg-white/[0.04] border border-[var(--color-border-strong)] text-[var(--color-fg-faint)]">
                     <IconClose size={14} />
                   </span>
@@ -62,7 +62,7 @@ export function WhyUs() {
             </h3>
             <ul className="mt-6 space-y-4">
               {ROWS.map((r, i) => (
-                <li key={i} className="flex items-start gap-3 text-[14px] md:text-[15px] leading-[1.55] text-white">
+                <li key={i} className="flex items-start gap-3 text-[16px] md:text-[17px] leading-[1.55] text-white">
                   <span className="mt-0.5 flex-shrink-0 inline-flex items-center justify-center w-6 h-6 rounded-full bg-[var(--color-accent-500)]/25 border border-[var(--color-accent-400)]/50 text-[var(--color-accent-400)]">
                     <IconCheck size={14} />
                   </span>

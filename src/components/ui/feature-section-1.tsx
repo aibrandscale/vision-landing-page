@@ -91,12 +91,13 @@ const FeatureSection = React.forwardRef<HTMLElement, FeatureSectionProps>(
               </p>
             )}
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-              <Button
+              <button
+                type="button"
                 onClick={callToAction.primaryAction}
-                className="w-full sm:w-auto h-14 px-10 rounded-full text-[16px] font-semibold"
+                className="vs-cta-premium w-full sm:w-auto h-14 px-10 rounded-full text-[16px] font-semibold inline-flex items-center justify-center"
               >
-                {callToAction.primaryLabel}
-              </Button>
+                <span className="relative">{callToAction.primaryLabel}</span>
+              </button>
               {callToAction.secondaryLabel && (
                 <Button
                   variant="outline"

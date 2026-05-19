@@ -57,7 +57,23 @@ const FEATURES = [
 
 export function Services({ onApply }: Props = {}) {
   return (
-    <div id="services" className="relative">
+    <div
+      id="services"
+      className="relative bg-black"
+      style={{
+        backgroundImage: `radial-gradient(circle at 1px 1px, rgba(255,255,255,0.05) 1px, transparent 0)`,
+        backgroundSize: "22px 22px",
+      }}
+    >
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-40 z-[1]"
+        style={{
+          background:
+            "linear-gradient(to top, var(--background) 0%, rgba(7,4,15,0.6) 50%, transparent 100%)",
+        }}
+      />
+      <div className="relative z-10">
       <FeatureSection
         eyebrow={<SectionEyebrow>Услуги</SectionEyebrow>}
         title={"Какво се случва когато работиш с Vision Studios"}
@@ -68,9 +84,9 @@ export function Services({ onApply }: Props = {}) {
             ? {
                 title: (
                   <>
-                    Готов ли си
+                    Готов ли си да увеличиш
                     <br />
-                    за реален растеж?
+                    продажбите си?
                   </>
                 ),
                 primaryLabel: "Кандидатствай",
@@ -79,6 +95,7 @@ export function Services({ onApply }: Props = {}) {
             : undefined
         }
       />
+      </div>
     </div>
   );
 }

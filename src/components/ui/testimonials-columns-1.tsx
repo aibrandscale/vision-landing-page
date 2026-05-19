@@ -37,7 +37,7 @@ export const TestimonialsColumn = ({ className, testimonials, duration = 10 }: P
                   className="vs-card p-8 rounded-3xl max-w-xs w-full"
                   key={`${index}-${i}`}
                 >
-                  <div className="text-[14px] leading-[1.6] text-[var(--color-fg-muted)]">
+                  <div className="text-[16px] md:text-[17px] leading-[1.6] text-[var(--color-fg-muted)]">
                     {text}
                   </div>
                   <div className="flex items-center gap-3 mt-5">
@@ -49,10 +49,10 @@ export const TestimonialsColumn = ({ className, testimonials, duration = 10 }: P
                       className="h-10 w-10 rounded-full object-cover border border-white/10"
                     />
                     <div className="flex flex-col">
-                      <div className="text-[14px] font-medium tracking-tight leading-5 text-white">
+                      <div className="text-[15px] font-medium tracking-tight leading-5 text-white">
                         {name}
                       </div>
-                      <div className="text-[12px] leading-5 text-[var(--color-fg-faint)] tracking-tight">
+                      <div className="text-[13px] leading-5 text-[var(--color-fg-faint)] tracking-tight">
                         {role}
                       </div>
                     </div>

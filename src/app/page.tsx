@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { Banner } from "@/components/ui/banner";
 import { Hero } from "@/components/Hero";
 import { PartnersStrip } from "@/components/PartnersStrip";
 import { Services } from "@/components/Services";
@@ -18,6 +19,12 @@ export default function Page() {
 
   return (
     <>
+      <Banner
+        variant="normal"
+        className="bg-white text-black"
+      >
+        🚀 Готов ли си да увеличиш продажбите си?
+      </Banner>
       <main className="flex-1">
         <Hero onApply={openModal} />
         <PartnersStrip />

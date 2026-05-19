@@ -47,7 +47,7 @@ export function FAQ() {
                   aria-expanded={isOpen}
                   className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left min-h-[64px] hover:bg-white/[0.02] transition-colors"
                 >
-                  <span className="font-display text-[16px] md:text-[18px] font-medium tracking-[-0.01em] text-white">
+                  <span className="font-display text-[18px] md:text-[20px] font-semibold tracking-[-0.01em] text-white">
                     {item.q}
                   </span>
                   <span
@@ -60,7 +60,7 @@ export function FAQ() {
                 </button>
                 <div className="vs-accordion-content" data-open={isOpen}>
                   <div>
-                    <p className="px-6 pb-6 text-[14px] md:text-[15px] leading-[1.7] text-[var(--color-fg-dim)]">
+                    <p className="px-6 pb-6 text-[16px] md:text-[17px] leading-[1.7] text-[var(--color-fg-dim)]">
                       {item.a}
                     </p>
                   </div>
